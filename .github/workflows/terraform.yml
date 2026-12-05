@@ -124,7 +124,7 @@ jobs:
       # Exchanges the run's OIDC token for role credentials. No stored secrets:
       # nothing here reads from GitHub secrets at all.
       - name: Assume AWS role via OIDC
-        uses: aws-actions/configure-aws-credentials@e1253824e5c10ff9df46874f81ed3ec929e19cfd # v6.3.0
+        uses: aws-actions/configure-aws-credentials@45666896f5d8e0f10ae255413f3a4cdd03bdc8f5 # v6.3.1
         with:
           role-to-assume: ${{ env.AWS_ROLE_ARN }}
           aws-region: ${{ env.AWS_REGION }}
@@ -229,7 +229,7 @@ jobs:
           terraform_wrapper: false
 
       - name: Assume AWS apply role via OIDC
-        uses: aws-actions/configure-aws-credentials@e1253824e5c10ff9df46874f81ed3ec929e19cfd # v6.3.0
+        uses: aws-actions/configure-aws-credentials@45666896f5d8e0f10ae255413f3a4cdd03bdc8f5 # v6.3.1
         with:
           # ci/ output: ci_apply_role_arn. Not the plan role.
           role-to-assume: arn:aws:iam::964291633585:role/github-actions-terraform-apply
